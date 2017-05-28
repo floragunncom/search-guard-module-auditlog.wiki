@@ -1,3 +1,9 @@
+## Version 5 (28 MAY 17) - 2.4.x only
+* [Filter log events for certain users #8 PR #12](https://github.com/floragunncom/search-guard-module-auditlog/issues/8) - by @kreotak
+* [Write to date based indexes on ES #9](https://github.com/floragunncom/search-guard-module-auditlog/issues/9)
+
+This version will be released for Search Guard 5 together with SG v13
+
 ## Version 4 (09 JAN 17)
 * Add webhook integration in various format
 * Add detailed request and query logging
