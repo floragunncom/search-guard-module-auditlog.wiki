@@ -1,7 +1,7 @@
 # Download
 * [Download v4 for Search Guard 2 and Elasticsearch 2.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=2.3-4)
 
-* [Download v4 for Search Guard 2 and Elasticsearch 2.4.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=2.4-4)
+* [Download v5 for Search Guard 2 and Elasticsearch 2.4.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=2.4-5)
 
 * [Download v4 for Search Guard 5 and Elasticsearch 5.0.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=5.0-4)
 
