@@ -1,3 +1,7 @@
+## Version 5 (02 JUL 17) - 5.3.3, 5.4.0, 5.4.1, 5.4.2, 5.4.3 only
+* [Filter log events for certain users #8 PR #12](https://github.com/floragunncom/search-guard-module-auditlog/issues/8) - by @kreotak
+* [Write to date based indexes on ES #9](https://github.com/floragunncom/search-guard-module-auditlog/issues/9)
+
 ## Version 5 (28 MAY 17) - 2.4.x only
 * [Filter log events for certain users #8 PR #12](https://github.com/floragunncom/search-guard-module-auditlog/issues/8) - by @kreotak
 * [Write to date based indexes on ES #9](https://github.com/floragunncom/search-guard-module-auditlog/issues/9)
