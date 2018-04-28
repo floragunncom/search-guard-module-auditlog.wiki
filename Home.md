@@ -12,7 +12,7 @@
 
 * [Download v4 for Search Guard 5 and Elasticsearch 5.2.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=5.2-4)
 
-* [Download v5 for Search Guard 5 and Elasticsearch 5.3.x/5.4.x/5.5.x/5.6.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=5.3-5)
+* [Download v5 for Search Guard 5 and Elasticsearch 5.3.x/5.4.x/5.5.x/5.6.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-module-auditlog&v=5.3-6)
 
 All versions:
 [Maven central](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.floragunn%22%20AND%20a%3A%22dlic-search-guard-module-auditlog%22) - [Changelog](https://github.com/floragunncom/search-guard-module-auditlog/wiki/Changelog)
